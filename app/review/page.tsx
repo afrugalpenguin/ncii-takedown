@@ -7,8 +7,10 @@ import { ArrowLeft, ArrowRight, Copy, ExternalLink, Check, Mail } from 'lucide-r
 import ProgressBar from '@/components/ProgressBar';
 import { getCase, markAsSubmitted } from '@/lib/storage';
 import { generateRequestBody, generateEmailLink, copyToClipboard } from '@/lib/templates';
-import platformData from '@/data/platforms.json';
-import { Platform, Case } from '@/lib/types';
+import platformDataJson from '@/data/platforms.json';
+import { Platform, Case, PlatformData } from '@/lib/types';
+
+const platformData = platformDataJson as PlatformData;
 
 export default function ReviewPage() {
   const router = useRouter();

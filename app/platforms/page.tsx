@@ -6,7 +6,10 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowRight, Clock, ExternalLink } from 'lucide-react';
 import ProgressBar from '@/components/ProgressBar';
 import { getCase, saveCase } from '@/lib/storage';
-import platformData from '@/data/platforms.json';
+import platformDataJson from '@/data/platforms.json';
+import { PlatformData } from '@/lib/types';
+
+const platformData = platformDataJson as PlatformData;
 
 export default function PlatformsPage() {
   const router = useRouter();

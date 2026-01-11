@@ -15,8 +15,10 @@ import {
 } from 'lucide-react';
 import ProgressBar from '@/components/ProgressBar';
 import { getCase, clearCase, updateSubmission } from '@/lib/storage';
-import platformData from '@/data/platforms.json';
-import { Case, Submission } from '@/lib/types';
+import platformDataJson from '@/data/platforms.json';
+import { Case, Submission, PlatformData } from '@/lib/types';
+
+const platformData = platformDataJson as PlatformData;
 
 type SubmissionStatus = Submission['status'];
 
