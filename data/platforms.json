@@ -2,13 +2,13 @@
   "platforms": [
     {
       "id": "meta",
-      "name": "Meta (Facebook/Instagram)",
+      "name": "Meta (Facebook/Instagram/Threads)",
       "icon": "facebook",
       "reportingUrl": "https://www.facebook.com/help/contact/567360146613371",
       "method": "form",
       "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
       "estimatedResponseDays": "1-3",
-      "notes": "Meta has a dedicated NCII reporting form that covers both Facebook and Instagram. They typically respond quickly.",
+      "notes": "Meta has a dedicated NCII reporting form that covers Facebook, Instagram, and Threads. They are a StopNCII.org partner and typically respond quickly.",
       "templateFields": {
         "subject": "Non-Consensual Intimate Image Report",
         "bodyTemplate": "I am reporting non-consensual intimate imagery (NCII) that has been shared without my consent.\n\nContent URLs:\n{contentUrls}\n\nI confirm that:\n- I am the person depicted in these images/videos, or I am reporting on behalf of someone depicted\n- These images were shared without consent\n- I request immediate removal of this content\n\nAdditional context:\n{description}\n\nContact: {contactEmail}"
@@ -29,6 +29,20 @@
       }
     },
     {
+      "id": "bing",
+      "name": "Microsoft Bing",
+      "icon": "search",
+      "reportingUrl": "https://www.microsoft.com/en-us/concern/bing",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "3-7",
+      "notes": "Microsoft Bing is a StopNCII.org partner. They can remove intimate images from Bing search results. Report via their concern form.",
+      "templateFields": {
+        "subject": "Request to Remove Non-Consensual Intimate Images from Bing",
+        "bodyTemplate": "I am requesting removal of non-consensual intimate imagery from Bing search results.\n\nURLs to be removed:\n{contentUrls}\n\nI confirm this content depicts me and was shared without my consent. I request its removal under Microsoft's NCII policy.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
       "id": "twitter",
       "name": "X (Twitter)",
       "icon": "twitter",
@@ -36,7 +50,7 @@
       "method": "form",
       "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
       "estimatedResponseDays": "1-5",
-      "notes": "X/Twitter has specific policies against non-consensual nudity. Reports can be made even without an account.",
+      "notes": "X/Twitter is a StopNCII.org partner with policies against non-consensual nudity. Reports can be made without an account.",
       "templateFields": {
         "subject": "Non-Consensual Intimate Media Report",
         "bodyTemplate": "I am reporting non-consensual intimate media posted on X/Twitter.\n\nContent URLs:\n{contentUrls}\n\nThis content depicts me and was shared without my consent. I request immediate removal under X's non-consensual nudity policy.\n\nAdditional context:\n{description}\n\nContact email: {contactEmail}"
@@ -50,7 +64,7 @@
       "method": "form",
       "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
       "estimatedResponseDays": "1-3",
-      "notes": "TikTok has strict policies against intimate content. They typically act quickly on valid reports.",
+      "notes": "TikTok is a StopNCII.org partner with strict policies against intimate content. They typically act quickly on valid reports.",
       "templateFields": {
         "subject": "Report: Non-Consensual Intimate Content",
         "bodyTemplate": "I am reporting non-consensual intimate content on TikTok.\n\nVideo URLs:\n{contentUrls}\n\nThis content was posted without my consent and violates TikTok's community guidelines regarding intimate content.\n\nDetails:\n{description}\n\nContact: {contactEmail}"
@@ -64,10 +78,140 @@
       "method": "form",
       "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
       "estimatedResponseDays": "1-3",
-      "notes": "Reddit prohibits intimate media posted without consent. Use their report form and select 'Non-consensual intimate media'.",
+      "notes": "Reddit is a StopNCII.org partner. Use their report form and select 'Non-consensual intimate media'.",
       "templateFields": {
         "subject": "Non-Consensual Intimate Media Report",
         "bodyTemplate": "I am reporting non-consensual intimate media on Reddit.\n\nPost/Comment URLs:\n{contentUrls}\n\nThis content depicts me and was shared without my consent. I request removal under Reddit's policy against intimate media shared without consent.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
+      "id": "snapchat",
+      "name": "Snapchat",
+      "icon": "ghost",
+      "reportingUrl": "https://support.snapchat.com/en-US/i-need-help",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-3",
+      "notes": "Snap Inc. is a StopNCII.org partner. Use their Safety & Abuse reporting form. Include usernames of accounts sharing the content.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Image Report",
+        "bodyTemplate": "I am reporting the non-consensual sharing of intimate content on Snapchat.\n\nAccount usernames / Content details:\n{contentUrls}\n\nThis content was shared without my consent. I request immediate action under Snapchat's policies.\n\nAdditional context:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
+      "id": "bluesky",
+      "name": "Bluesky",
+      "icon": "cloud",
+      "reportingUrl": "https://bsky.social/about/support/community-guidelines",
+      "method": "email",
+      "emailAddress": "moderation@blueskyweb.xyz",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "Bluesky is a StopNCII.org partner. For best results, use in-app reporting. For appeals or if you don't have an account, email their moderation team.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Image Report",
+        "bodyTemplate": "To Bluesky Moderation Team,\n\nI am reporting non-consensual intimate content on Bluesky.\n\nContent URLs / Account handles:\n{contentUrls}\n\nThis intimate content depicts me and was shared without my consent. I request immediate removal under Bluesky's community guidelines.\n\nAdditional details:\n{description}\n\nContact: {contactEmail}\n\nThank you."
+      }
+    },
+    {
+      "id": "onlyfans",
+      "name": "OnlyFans",
+      "icon": "user",
+      "reportingUrl": "https://onlyfans.com/help",
+      "method": "email",
+      "emailAddress": "support@onlyfans.com",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-3",
+      "notes": "OnlyFans is a StopNCII.org partner. They require verification for all uploaded content. Contact support or use the help center.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Removal Request",
+        "bodyTemplate": "To OnlyFans Support,\n\nI am requesting removal of non-consensual intimate content.\n\nContent URLs / Account details:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal under OnlyFans' NCII policy.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}\n\nThank you."
+      }
+    },
+    {
+      "id": "pornhub",
+      "name": "Pornhub (Aylo)",
+      "icon": "film",
+      "reportingUrl": "https://www.pornhub.com/content-removal",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-2",
+      "notes": "Pornhub/Aylo is a StopNCII.org partner. They have a dedicated content removal request form and require verification for all uploads.",
+      "templateFields": {
+        "subject": "Non-Consensual Content Removal Request",
+        "bodyTemplate": "I am requesting removal of non-consensual intimate content.\n\nVideo URLs:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
+      "id": "redgifs",
+      "name": "RedGIFs",
+      "icon": "film",
+      "reportingUrl": "https://www.redgifs.com/support",
+      "method": "email",
+      "emailAddress": "support@redgifs.com",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "RedGIFs is a StopNCII.org partner. Use their support page or email directly. This site contains adult content.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Removal Request",
+        "bodyTemplate": "To RedGIFs Support,\n\nI am requesting removal of non-consensual intimate content.\n\nContent URLs:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal under your NCII policy.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}\n\nThank you."
+      }
+    },
+    {
+      "id": "patreon",
+      "name": "Patreon",
+      "icon": "heart",
+      "reportingUrl": "https://support.patreon.com/hc/en-us/requests/new",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "Patreon is a StopNCII.org partner with zero-tolerance for NCII. Submit a support request or email guidelines@patreon.com for Trust & Safety issues.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Report",
+        "bodyTemplate": "I am reporting non-consensual intimate content on Patreon.\n\nContent URLs / Creator page:\n{contentUrls}\n\nThis content depicts me and was shared without my consent. I request immediate removal under Patreon's Community Guidelines.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
+      "id": "playhouse",
+      "name": "Playhouse",
+      "icon": "home",
+      "reportingUrl": "https://about.playhouse.com",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "Playhouse is a StopNCII.org partner dedicated to creator safety. This site contains adult content.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Removal Request",
+        "bodyTemplate": "I am requesting removal of non-consensual intimate content on Playhouse.\n\nContent URLs:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
+      }
+    },
+    {
+      "id": "vivastreet",
+      "name": "ViVAstreet",
+      "icon": "globe",
+      "reportingUrl": "https://www.vivastreet.co.uk",
+      "method": "email",
+      "emailAddress": "team-uk@vivastreet.com",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "ViVAstreet is a StopNCII.org partner. Use the 'Report' feature on profiles or contact their support team directly.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Report",
+        "bodyTemplate": "To ViVAstreet Support,\n\nI am reporting non-consensual intimate content on ViVAstreet.\n\nListing/Profile URLs:\n{contentUrls}\n\nThis content depicts me and was shared without my consent. I request immediate removal.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}\n\nThank you."
+      }
+    },
+    {
+      "id": "f2f",
+      "name": "F2F",
+      "icon": "users",
+      "reportingUrl": "https://about.f2f.com/blogs/stopncii",
+      "method": "form",
+      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
+      "estimatedResponseDays": "1-5",
+      "notes": "F2F is a StopNCII.org partner. This site contains adult content. Visit their StopNCII page for reporting information.",
+      "templateFields": {
+        "subject": "Non-Consensual Intimate Content Removal Request",
+        "bodyTemplate": "I am requesting removal of non-consensual intimate content on F2F.\n\nContent URLs / Profile details:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
       }
     },
     {
@@ -82,34 +226,6 @@
       "templateFields": {
         "subject": "Report: Non-Consensual Intimate Content",
         "bodyTemplate": "I am reporting non-consensual intimate content shared on Discord.\n\nMessage links / Server information:\n{contentUrls}\n\nThis intimate content was shared without my consent and violates Discord's Terms of Service.\n\nDetails:\n{description}\n\nContact: {contactEmail}"
-      }
-    },
-    {
-      "id": "snapchat",
-      "name": "Snapchat",
-      "icon": "ghost",
-      "reportingUrl": "https://support.snapchat.com/en-US/i-need-help",
-      "method": "form",
-      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
-      "estimatedResponseDays": "1-3",
-      "notes": "Snapchat has a Safety & Abuse reporting form. Include usernames of accounts sharing the content.",
-      "templateFields": {
-        "subject": "Non-Consensual Intimate Image Report",
-        "bodyTemplate": "I am reporting the non-consensual sharing of intimate content on Snapchat.\n\nAccount usernames / Content details:\n{contentUrls}\n\nThis content was shared without my consent. I request immediate action under Snapchat's policies.\n\nAdditional context:\n{description}\n\nContact: {contactEmail}"
-      }
-    },
-    {
-      "id": "pornhub",
-      "name": "Pornhub (Aylo/MindGeek)",
-      "icon": "film",
-      "reportingUrl": "https://www.pornhub.com/content-removal",
-      "method": "form",
-      "requiredFields": ["victimName", "contactEmail", "contentUrls", "description"],
-      "estimatedResponseDays": "1-2",
-      "notes": "Pornhub requires verification for all uploaded content. They have a dedicated content removal request form.",
-      "templateFields": {
-        "subject": "Non-Consensual Content Removal Request",
-        "bodyTemplate": "I am requesting removal of non-consensual intimate content.\n\nVideo URLs:\n{contentUrls}\n\nI am the person depicted in this content and did not consent to its upload or distribution. I request immediate removal.\n\nAdditional information:\n{description}\n\nContact: {contactEmail}"
       }
     },
     {
