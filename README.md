@@ -15,18 +15,31 @@ A privacy-first tool to help victims of non-consensual intimate imagery (NCII) r
 - Track submission status
 - Links to additional support resources
 
-## Supported Platforms (MVP)
+## Supported Platforms
 
-1. Meta (Facebook/Instagram)
-2. Google (Search/Images/Drive)
-3. X (Twitter)
-4. TikTok
-5. Reddit
-6. Discord
-7. Snapchat
-8. Pornhub (Aylo/MindGeek)
-9. Telegram
-10. Imgur
+**18 platforms** supported, including all [StopNCII.org industry partners](https://stopncii.org/partners/industry-partners/).
+
+### StopNCII Partners
+- Meta (Facebook/Instagram/Threads)
+- Microsoft Bing
+- X (Twitter)
+- TikTok
+- Reddit
+- Snapchat
+- Bluesky
+- OnlyFans
+- Pornhub (Aylo)
+- RedGIFs
+- Patreon
+- Playhouse
+- ViVAstreet
+- F2F (Fling2Fling)
+
+### Additional Platforms
+- Google (Search/Images/Drive)
+- Discord
+- Telegram
+- Imgur
 
 ## Getting Started
 
@@ -42,6 +55,22 @@ npm run build
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Testing
+
+```bash
+# Run E2E tests
+npm test
+
+# Run tests with UI
+npm run test:ui
+
+# Run tests in headed mode (see browser)
+npm run test:headed
+
+# Run platform URL health checks
+npm run test:urls
+```
 
 ## Project Structure
 
