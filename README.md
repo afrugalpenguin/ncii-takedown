@@ -1,5 +1,7 @@
 # NCII Takedown Tool
 
+© 2025 TCW Technology Services Ltd. All rights reserved.
+
 A privacy-first tool to help victims of non-consensual intimate imagery (NCII) request content removal from major platforms.
 
 ## Key Principles
